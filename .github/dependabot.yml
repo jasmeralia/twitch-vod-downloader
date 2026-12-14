@@ -1,5 +1,11 @@
 version: 2
 updates:
+- package-ecosystem: uv
+  directory: /
+  schedule:
+    interval: weekly
+  reviewers:
+  - jasmeralia
 - package-ecosystem: pip
   directory: /
   schedule:
